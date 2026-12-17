@@ -1,0 +1,14 @@
+# Standard "Noch mal!" board, transcribed from a product photo.
+# Columns A-O, rows top to bottom. g=green y=yellow b=blue p=pink o=orange, UPPERCASE = star.
+#
+# Not directly visible on the photo (please check against a real pad):
+#   - hidden under the pen, derived from the rule that every color has exactly one
+#     block of each size 1-6: M1 N1 L2 M2 K3 L3 J4 K4 I5 H6
+#   - stars under existing crosses, derived from "one star per column": F4 and G3
+g g g y y y y G b b b O y y y
+o g Y g Y y o o p B b o o g g
+B g p g g g G p p p y y o g g
+b p p g o O b b g g y y o P b
+p o o o o p b b o o o p p p p
+p B b P p p p y Y o P b b b O
+y y b b b b p y y y g g G o o
